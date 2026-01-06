@@ -1,2 +1,2 @@
 # precifica-adv-ads
-Arquivo app-ads.txt para monetização do Precifica ADV
+google.com, pub-2982703484582124, DIRECT, f08c47fec0942fa0
